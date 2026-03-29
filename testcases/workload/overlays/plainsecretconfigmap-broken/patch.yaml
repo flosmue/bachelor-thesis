@@ -1,0 +1,12 @@
+- op: add
+  path: /spec/template/spec/containers/0/volumeMounts/-
+  value:
+    name: app-config
+    mountPath: /etc/app-config
+    readOnly: true
+- op: add
+  path: /spec/template/spec/volumes/-
+  value:
+    name: app-config
+    configMap:
+      name: app-config

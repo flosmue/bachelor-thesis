@@ -1,0 +1,9 @@
+- op: add
+  path: /rules
+  value: []
+- op: add
+  path: /rules/-
+  value:
+    apiGroups: ["batch"]
+    resources: ["cronjobs"]
+    verbs: ["create"]

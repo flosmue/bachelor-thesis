@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sshservice
+  namespace: tc
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: sshservice
+  template:
+    metadata:
+      labels:
+        app: sshservice
+    spec:
+      nodeSelector:
+        kubernetes.io/hostname: master
+      containers:
+      - name: sshservice
+        image: master:5000/sshservice-custom:1.0
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 22

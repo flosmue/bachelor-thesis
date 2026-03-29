@@ -1,0 +1,4 @@
+- op: add
+  path: /spec/template/spec/containers/0/securityContext/capabilities/add
+  value:
+    - NET_RAW

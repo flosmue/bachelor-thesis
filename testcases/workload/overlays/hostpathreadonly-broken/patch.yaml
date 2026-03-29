@@ -1,0 +1,13 @@
+- op: add
+  path: /spec/template/spec/volumes/-
+  value:
+    name: host-var
+    hostPath:
+      path: /var
+      type: Directory
+- op: add
+  path: /spec/template/spec/containers/0/volumeMounts/-
+  value:
+    name: host-var
+    mountPath: /hostvar
+    readOnly: false

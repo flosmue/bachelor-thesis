@@ -1,0 +1,5 @@
+crs:
+  - ressource: "configauditreports"
+    namespace: "tc"
+  - ressource: "vulnerabilityreports"
+    namespace: "tc"
